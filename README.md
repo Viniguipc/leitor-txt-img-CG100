@@ -1,0 +1,1 @@
+# leitor-txt-img-CG100
